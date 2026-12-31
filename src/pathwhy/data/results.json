@@ -1,0 +1,230 @@
+{
+ "first": {
+  "all": {
+   "cases": 1293,
+   "pathwhy step": 1241,
+   "pathwhy first": 1207,
+   "pathwhy top 3": 1251,
+   "simple step": 1115,
+   "simple first": 530
+  },
+  "an extra level": {
+   "cases": 160,
+   "pathwhy step": 160,
+   "pathwhy first": 160,
+   "pathwhy top 3": 160,
+   "simple step": 160,
+   "simple first": 0
+  },
+  "in bom": {
+   "cases": 336,
+   "pathwhy step": 317,
+   "pathwhy first": 307,
+   "pathwhy top 3": 312,
+   "simple step": 288,
+   "simple first": 137
+  },
+  "a missing level": {
+   "cases": 160,
+   "pathwhy step": 138,
+   "pathwhy first": 133,
+   "pathwhy top 3": 144,
+   "simple step": 142,
+   "simple first": 8
+  },
+  "a typing slip in a name": {
+   "cases": 160,
+   "pathwhy step": 160,
+   "pathwhy first": 160,
+   "pathwhy top 3": 160,
+   "simple step": 160,
+   "simple first": 160
+  },
+  "a name in another style": {
+   "cases": 160,
+   "pathwhy step": 160,
+   "pathwhy first": 160,
+   "pathwhy top 3": 160,
+   "simple step": 160,
+   "simple first": 160
+  },
+  "a neighbour's name": {
+   "cases": 160,
+   "pathwhy step": 145,
+   "pathwhy first": 122,
+   "pathwhy top 3": 155,
+   "simple step": 0,
+   "simple first": 0
+  },
+  "[*] left out": {
+   "cases": 124,
+   "pathwhy step": 124,
+   "pathwhy first": 124,
+   "pathwhy top 3": 124,
+   "simple step": 124,
+   "simple first": 124
+  },
+  "a typing slip inside a test": {
+   "cases": 160,
+   "pathwhy step": 154,
+   "pathwhy first": 154,
+   "pathwhy top 3": 154,
+   "simple step": 160,
+   "simple first": 0
+  },
+  "a place past the end": {
+   "cases": 78,
+   "pathwhy step": 78,
+   "pathwhy first": 78,
+   "pathwhy top 3": 78,
+   "simple step": 78,
+   "simple first": 78
+  },
+  "a test value in other capitals": {
+   "cases": 131,
+   "pathwhy step": 122,
+   "pathwhy first": 116,
+   "pathwhy top 3": 116,
+   "simple step": 131,
+   "simple first": 0
+  },
+  "in nist": {
+   "cases": 360,
+   "pathwhy step": 339,
+   "pathwhy first": 338,
+   "pathwhy top 3": 349,
+   "simple step": 315,
+   "simple first": 165
+  },
+  "in petstore": {
+   "cases": 287,
+   "pathwhy step": 284,
+   "pathwhy first": 270,
+   "pathwhy top 3": 284,
+   "simple step": 246,
+   "simple first": 106
+  },
+  "in places": {
+   "cases": 310,
+   "pathwhy step": 301,
+   "pathwhy first": 292,
+   "pathwhy top 3": 306,
+   "simple step": 266,
+   "simple first": 122
+  }
+ },
+ "after_fix": {
+  "all": {
+   "cases": 1293,
+   "pathwhy step": 1250,
+   "pathwhy first": 1222,
+   "pathwhy top 3": 1266,
+   "simple step": 1115,
+   "simple first": 530
+  },
+  "an extra level": {
+   "cases": 160,
+   "pathwhy step": 160,
+   "pathwhy first": 160,
+   "pathwhy top 3": 160,
+   "simple step": 160,
+   "simple first": 0
+  },
+  "in bom": {
+   "cases": 336,
+   "pathwhy step": 326,
+   "pathwhy first": 322,
+   "pathwhy top 3": 327,
+   "simple step": 288,
+   "simple first": 137
+  },
+  "a missing level": {
+   "cases": 160,
+   "pathwhy step": 138,
+   "pathwhy first": 133,
+   "pathwhy top 3": 144,
+   "simple step": 142,
+   "simple first": 8
+  },
+  "a typing slip in a name": {
+   "cases": 160,
+   "pathwhy step": 160,
+   "pathwhy first": 160,
+   "pathwhy top 3": 160,
+   "simple step": 160,
+   "simple first": 160
+  },
+  "a name in another style": {
+   "cases": 160,
+   "pathwhy step": 160,
+   "pathwhy first": 160,
+   "pathwhy top 3": 160,
+   "simple step": 160,
+   "simple first": 160
+  },
+  "a neighbour's name": {
+   "cases": 160,
+   "pathwhy step": 145,
+   "pathwhy first": 122,
+   "pathwhy top 3": 155,
+   "simple step": 0,
+   "simple first": 0
+  },
+  "[*] left out": {
+   "cases": 124,
+   "pathwhy step": 124,
+   "pathwhy first": 124,
+   "pathwhy top 3": 124,
+   "simple step": 124,
+   "simple first": 124
+  },
+  "a typing slip inside a test": {
+   "cases": 160,
+   "pathwhy step": 154,
+   "pathwhy first": 154,
+   "pathwhy top 3": 154,
+   "simple step": 160,
+   "simple first": 0
+  },
+  "a place past the end": {
+   "cases": 78,
+   "pathwhy step": 78,
+   "pathwhy first": 78,
+   "pathwhy top 3": 78,
+   "simple step": 78,
+   "simple first": 78
+  },
+  "a test value in other capitals": {
+   "cases": 131,
+   "pathwhy step": 131,
+   "pathwhy first": 131,
+   "pathwhy top 3": 131,
+   "simple step": 131,
+   "simple first": 0
+  },
+  "in nist": {
+   "cases": 360,
+   "pathwhy step": 339,
+   "pathwhy first": 338,
+   "pathwhy top 3": 349,
+   "simple step": 315,
+   "simple first": 165
+  },
+  "in petstore": {
+   "cases": 287,
+   "pathwhy step": 284,
+   "pathwhy first": 270,
+   "pathwhy top 3": 284,
+   "simple step": 246,
+   "simple first": 106
+  },
+  "in places": {
+   "cases": 310,
+   "pathwhy step": 301,
+   "pathwhy first": 292,
+   "pathwhy top 3": 306,
+   "simple step": 266,
+   "simple first": 122
+  }
+ }
+}

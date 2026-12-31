@@ -1,0 +1,13 @@
+{
+  "order": {
+    "id": 1042,
+    "customer": {"name": "Amira", "post_code": "0150"},
+    "lines": [
+      {"product": {"title": "Oak chair", "price": 79.5}, "count": 4, "status": "sent"},
+      {"product": {"title": "Oak table", "price": 340.0}, "count": 1, "status": "waiting"},
+      {"product": {"title": "Wool rug", "price": 120.0}, "count": 2, "status": "sent"}
+    ],
+    "payments": [{"date": "2026-03-01", "amount": 898.0}]
+  },
+  "shipping-label": "NO-7781"
+}
